@@ -7,7 +7,7 @@ name = "Euro-Office"
 description.en = "Create and edit documents collaboratively"
 description.fr = "Créez et éditer des documents collaborativement"
 
-version = "9.3.5~ynh1"
+version = "9.3.8~ynh1"
 
 maintainers = []
 
@@ -47,10 +47,10 @@ ram.runtime = "2000M"
 [resources]
 
     [resources.sources.main]
-    amd64.url = "https://github.com/Euro-Office/DocumentServer/releases/download/v9.3.5/euro-office-documentserver_9.3.5-0_amd64.deb"
-    amd64.sha256 = "2c14ce8eabcf58bd4d6e56ca7304d565de48e6867f4bbd31ef41a9bacfcbaa13"
-    arm64.url = "https://github.com/Euro-Office/DocumentServer/releases/download/v9.3.5/euro-office-documentserver_9.3.5-0_arm64.deb"
-    arm64.sha256 = "a9ae23a193a64c19ff3a005515e8c148528418766857b099caeb7655fd6e0110"
+    amd64.url = "https://github.com/Euro-Office/DocumentServer/releases/download/v9.3.8/euro-office-documentserver_9.3.8-0_amd64.deb"
+    amd64.sha256 = "c22213cdaffafd6ac437f2138a174bad1472c8f659d9e833a1163cbb14114393"
+    arm64.url = "https://github.com/Euro-Office/DocumentServer/releases/download/v9.3.8/euro-office-documentserver_9.3.8-0_arm64.deb"
+    arm64.sha256 = "c40f9c6b66af792a051a41182b484a3237be6d0d677313759f6f985c06519255"
     extract = false
     rename = "euro-office-documentserver.deb"
     autoupdate.asset.amd64 = ".*amd64.deb$"
